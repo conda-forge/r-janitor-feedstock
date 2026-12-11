@@ -3,7 +3,7 @@
 
 package:
   name: r-janitor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 27c401302a62cafe8e68e66a51073834bc7930872282e0feb151d13629ae6cdf
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
